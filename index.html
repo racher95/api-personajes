@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buscador de Personajes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🚀 Buscador de Personajes</h1>
+        <p class="subtitle">Explorador de personajes usando API</p>
+      </header>
+
+      <div class="search-section">
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar personaje por nombre..."
+          />
+          <button id="searchBtn">Buscar</button>
+        </div>
+
+        <div class="filters">
+          <select id="statusFilter">
+            <option value="">Todos los estados</option>
+            <option value="alive">Vivo</option>
+            <option value="dead">Muerto</option>
+            <option value="unknown">Desconocido</option>
+          </select>
+
+          <select id="genderFilter">
+            <option value="">Todos los géneros</option>
+            <option value="male">Masculino</option>
+            <option value="female">Femenino</option>
+            <option value="genderless">Sin género</option>
+            <option value="unknown">Desconocido</option>
+          </select>
+
+          <button id="randomBtn">🎲 Personaje Aleatorio</button>
+        </div>
+      </div>
+
+      <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>Cargando personajes...</p>
+      </div>
+
+      <div id="error" class="error" style="display: none">
+        <p>❌ Error al cargar los datos. Por favor, intenta nuevamente.</p>
+      </div>
+
+      <div class="stats" id="stats">
+        <!-- Las estadísticas se cargarán aquí -->
+      </div>
+
+      <div class="characters-grid" id="charactersGrid">
+        <!-- Los personajes se cargarán aquí dinámicamente -->
+      </div>
+
+      <div class="pagination" id="pagination">
+        <!-- Los botones de paginación se cargarán aquí -->
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Proyecto usando
+        <a href="https://rickandmortyapi.com/" target="_blank"
+          >Rick and Morty API</a
+        >
+      </p>
+      <p>Taller de APIs - 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
